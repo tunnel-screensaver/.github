@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/tunnel-screensaver/tunnel-screensaver/main/docs/branding/tunnel-screensaver-logo.png" width="128" height="128" alt="Blue and violet wormhole logo">
+
 # Tunnel Screensaver
 
 Fly through luminous wormholes, root-lined dirt passages, and gemstone-studded stone tunnels that open into torchlit halls. Tunnel Screensaver is free and open source for Apple silicon Macs running macOS 27 or later.
